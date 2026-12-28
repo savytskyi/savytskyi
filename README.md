@@ -1,16 +1,72 @@
-## Hi there 👋
+# Hi, I'm Kyrylo 👋
 
-<!--
-**savytskyi/savytskyi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🛠️ **Full-stack product engineer** · 🚀 **Founder of [bullish.trade](https://bullish.trade), [getadpulse.app](https://getadpulse.app) and [mova.io](https://mova.io)** · 🌍 **Open-source builder**
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+I build software products from their first MVPs to millions of users. Three products I've worked on were acquired by Intuit, Deltek and VTS.
+
+13+ years of software engineering, from mobile applications to complete SaaS platforms, financial research tools and data systems. I like solving real problems, building things I would use myself, and sharing them with others.
+
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Swift](https://img.shields.io/badge/-Swift-FA7343?style=flat-square&logo=swift&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+![Animated ANSI financial terminal with Kyrylo Savytskyi main tech stack and experience](assets/profile-network-workstation.gif)
+
+## 💪 Open Source
+
+- 📈 **[Savytskyi Research](https://github.com/savytskyi/research)** — Self-hosted research platform for equities, commodities, macroeconomics, crypto, options and market depth.
+- 📊 **[Savytskyi Charts](https://github.com/savytskyi/charts)** — React Canvas charting library powered by Rust and WebAssembly, with financial, statistical and time-series visualizations. Available on [npm](https://www.npmjs.com/package/@savytskyi/charts).
+- 💸 **[AdPulse](https://github.com/savytskyi/adpulse)** — Self-hosted marketing analytics and attribution across advertising, social networks, communities and payment providers. [Website](https://getadpulse.app/).
+- 💈 **[Corebase](https://github.com/savytskyi/corebase)** — Booking, scheduling, payments, customer management, embeddable widgets and white-label mobile apps for service businesses.
+- 🧱 **[Foundation](https://github.com/savytskyi/foundation)** — A reusable SaaS monorepo with API, web, mobile, admin and landing applications, including shared accounts, billing and subscriptions.
+
+## 🚀 Selected Client Work
+
+Some of the awesome products I've helped build and maintain for clients and engineering teams:
+
+- **TradeGecko** — Acquired by **Intuit**. Built an iPhone and iPad inventory and sales application with offline synchronization and Bluetooth barcode scanner integrations.
+
+- **ArchiSnapper** — Acquired by **Deltek**. Built the native iOS and Android apps and maintained them for seven years. Offline synchronization, PDF annotations and automated construction reports.
+
+- **Rise Buildings** — Acquired by **VTS**. Led mobile development of an enterprise property management platform covering access, visitors, payments, reservations and maintenance.
+
+- **VidaLingua** — **15M+ downloads**. Led development and maintenance of 24 mobile application variants across six languages, with high-performance offline dictionaries and interactive learning tools.
+
+- **PackPoint** — **5M+ downloads**. Built and maintained a travel packing assistant that generates personalized lists based on destination, weather and activities. Google Play Editors' Choice.
+
+- **HealthBuddy** — Built AlkoLog and AYA Connect from scratch using React Native. Both applications were officially recommended by Denmark’s Board for Health Apps.
+
+More projects on [savytskyi.com](https://savytskyi.com) and [mova.io](https://mova.io).
+
+## Recognition
+
+Applications I've developed have been featured by Apple and Google and covered by **The Washington Post, BBC, CNN, TechCrunch, Lifehacker, and even Cosmopolitan. 💄😅**
+
+## 🔬 Currently Exploring
+
+- **Financial research** — Market microstructure, historical data, quantitative research and reproducible analysis.
+- **Self-hosted software** — Building useful applications that people can run on their own infrastructure.
+- **Applied AI** — Bringing AI into research, data analysis and practical software engineering.
+- **Developer experience** — Reusable foundations, better tooling and less repetitive work.
+
+
+## 📚 From the Archives
+
+Author of *iOS Development with RubyMotion* (2015, when Ruby was cool). My earlier work spans native iOS and Android development, Objective-C, RubyMotion, mobile libraries and indie applications.
+
+## Connect
+
+[![Website](https://img.shields.io/badge/-savytskyi.com-181717?style=flat-square&logo=googlechrome&logoColor=white)](https://savytskyi.com)
+[![mova.io](https://img.shields.io/badge/-mova.io-2563EB?style=flat-square)](https://mova.io)
+[![GitHub](https://img.shields.io/badge/-Follow-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/savytskyi)
+
+---
+
+> Build useful things. Ship them. Make them maintainable.
