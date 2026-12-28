@@ -13,6 +13,7 @@ I build software products from their first MVPs to millions of users. Three prod
 ![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![React Native](https://img.shields.io/badge/-React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Swift](https://img.shields.io/badge/-Swift-FA7343?style=flat-square&logo=swift&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -59,7 +60,10 @@ Applications I've developed have been featured by Apple and Google and covered b
 
 ## 📚 From the Archives
 
-Author of *iOS Development with RubyMotion* (2015, when Ruby was cool). My earlier work spans native iOS and Android development, Objective-C, RubyMotion, mobile libraries and indie applications.
+Author of *iOS Development with RubyMotion* (2015, when Ruby was cool) — a practical guide to building native iOS applications with Ruby. [Github mirror](https://github.com/savytskyi/rubymotion-book)
+
+
+My earlier work spans native iOS and Android development, Objective-C, RubyMotion, mobile libraries and indie applications.
 
 ## Connect
 
