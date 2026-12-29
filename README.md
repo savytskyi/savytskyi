@@ -22,11 +22,11 @@ I build software products from their first MVPs to millions of users. Three prod
 
 ## 💪 Open Source
 
-- 📈 **[Savytskyi Research](https://github.com/savytskyi/research)** — Self-hosted research platform for equities, commodities, macroeconomics, crypto, options and market depth.
-- 📊 **[Savytskyi Charts](https://github.com/savytskyi/charts)** — React Canvas charting library powered by Rust and WebAssembly, with financial, statistical and time-series visualizations. Available on [npm](https://www.npmjs.com/package/@savytskyi/charts).
-- 💸 **[AdPulse](https://github.com/savytskyi/adpulse)** — Self-hosted marketing analytics and attribution across advertising, social networks, communities and payment providers. [Website](https://getadpulse.app/).
-- 💈 **[Corebase](https://github.com/savytskyi/corebase)** — Booking, scheduling, payments, customer management, embeddable widgets and white-label mobile apps for service businesses.
-- 🧱 **[Foundation](https://github.com/savytskyi/foundation)** — A reusable SaaS monorepo with API, web, mobile, admin and landing applications, including shared accounts, billing and subscriptions.
+- 📈 **[Savytskyi Research](https://research.savytskyi.com)** — Self-hosted research platform for equities, commodities, macroeconomics, crypto, options and market depth. [Source](https://github.com/savytskyi/research)
+- 📊 **[Savytskyi Charts](https://charts.savytskyi.com)** — React Canvas charting library powered by Rust and WebAssembly, with financial, statistical and time-series visualizations. [Source](https://github.com/savytskyi/charts) · [npm](https://www.npmjs.com/package/@savytskyi/charts)
+- 💸 **[AdPulse](https://getadpulse.app)** — Self-hosted marketing analytics and attribution across advertising, social networks, communities and payment providers. [Source](https://github.com/savytskyi/adpulse)
+- 💈 **[Corebase](https://corebase.savytskyi.com)** — Booking, scheduling, payments, customer management, embeddable widgets and white-label mobile apps for service businesses. [Source](https://github.com/savytskyi/corebase)
+- 🧱 **[Foundation](https://foundation.savytskyi.com)** — A reusable SaaS monorepo with API, web, mobile, admin and landing applications, including shared accounts, billing and subscriptions. [Source](https://github.com/savytskyi/foundation)
 
 ## 🚀 Selected Client Work
 
