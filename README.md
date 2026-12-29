@@ -8,9 +8,13 @@
 
 
 
-I build software products from their first MVPs to millions of users. Three products I've worked on were acquired by Intuit, Deltek and VTS.
+I build mobile applications, SaaS platforms and data-intensive software for founders and engineering teams.
 
-13+ years of software engineering, from mobile applications to complete SaaS platforms, financial research tools and data systems. I like solving real problems, building things I would use myself, and sharing them with others.
+Over 13 years in software engineering. Three products I helped develop were acquired by Intuit, Deltek and VTS. Other applications I've worked on have reached millions of users.
+
+I also build and maintain open-source software, particularly financial research tools, developer infrastructure and self-hosted applications.
+
+**Available for remote projects, long-term contracts and engineering roles.**
 
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
