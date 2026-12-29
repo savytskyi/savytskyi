@@ -4,7 +4,7 @@
 
 🚀 **Founder: [bullish.trade](https://bullish.trade), [getadpulse.app](https://getadpulse.app) and [mova.io](https://mova.io)**
 
-🌐 [savytskyi.com](https://savytskyi.com) · 💼 [LinkedIn](https://www.linkedin.com/in/savytskyi/) · ✉️ [Email](mailto:kyrylo@mova.io)
+🌐 [savytskyi.com](https://savytskyi.com) · 💼 [LinkedIn](https://www.linkedin.com/in/savytskyi/) · ✉️ [Email](mailto:mail@savytskyi.com)
 
 
 
