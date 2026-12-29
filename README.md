@@ -1,6 +1,9 @@
 # Hi, I'm Kyrylo 👋
 
-🛠️ **Full-stack product engineer** · 🚀 **Founder: [bullish.trade](https://bullish.trade), [getadpulse.app](https://getadpulse.app) and [mova.io](https://mova.io)** · 🌍 **Open-source builder**
+🛠️ **Full-stack product engineer** · 🌍 **Open-source builder**
+
+🚀 **Founder: [bullish.trade](https://bullish.trade), [getadpulse.app](https://getadpulse.app) and [mova.io](https://mova.io)**
+
 🌐 [savytskyi.com](https://savytskyi.com) · 💼 [LinkedIn](https://www.linkedin.com/in/savytskyi/) · ✉️ [Email](mailto:kyrylo@mova.io)
 
 
